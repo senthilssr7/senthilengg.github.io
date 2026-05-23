@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us &amp; Quality | Senthil Engineering Works</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-badge">SEW</div>
+            <div class="logo-text">Senthil Engineering Works<small>Construction &amp; Structural Engineering</small></div>
+        </a>
+        <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="document.getElementById('navMenu').classList.toggle('active')">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header">
+    <div class="ph-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; About Us</div>
+        <h1>About Us &amp; Quality</h1>
+        <p>A trusted name in structural fabrication, erection, and mechanical engineering for over four decades.</p>
+    </div>
+</div>
+
+<section class="content-section alt">
+    <div class="section-inner">
+        <div class="section-label">Introduction</div>
+        <h2 class="section-title">Who We Are</h2>
+        <p class="section-subtitle">Over 40 years of experience in construction and engineering across India.</p>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    M/s Senthil Engineering Works is an Engineering company in the field of construction of
+                    <strong>Refineries, Petrochemicals, Power Plants, Dairy Farms, Sugar Plants, and Textile Industries</strong>.
+                    We have a highly skilled professional team of Managers, Engineers, Technical and Non-technical Staff,
+                    Planning and Inspections Cells to take care of the job requirements.
+                </p>
+                <p>
+                    The company has been in this field for the last <strong>40+ years</strong>, undertaking works of all types of piping,
+                    structural and related mechanical field works. We are committed to attain, deliver and maintain the
+                    highest standards of quality in all our operations through systematic and professional approach.
+                </p>
+                <p>
+                    The company has a turnover of <strong>&#8377;1.5 Crore per annum</strong> and a strong resource backup.
+                    All modernized tools and tackles are available with the concern at all times.
+                </p>
+                <div class="director">
+                    <strong>V. Swaminathan</strong>
+                    <span>Managing Director</span>
+                </div>
+            </div>
+            <div class="about-highlights">
+                <div class="hl-card">
+                    <div class="hl-num">40+</div>
+                    <div class="hl-lbl">Years in Business</div>
+                </div>
+                <div class="hl-card">
+                    <div class="hl-num">&#8377;1.5 Cr</div>
+                    <div class="hl-lbl">Annual Turnover</div>
+                </div>
+                <div class="hl-card">
+                    <div class="hl-num">35+</div>
+                    <div class="hl-lbl">Major Projects</div>
+                </div>
+                <div class="hl-card">
+                    <div class="hl-num">100+</div>
+                    <div class="hl-lbl">Equipment &amp; Tools</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="section-inner">
+        <div class="section-label">Our Commitment</div>
+        <h2 class="section-title">Quality Policy</h2>
+        <p class="section-subtitle">Systematic and professional approach to ensure the highest standards in every project.</p>
+        <div class="quality-card">
+            <p>
+                We at Senthil Engineering Works are committed to attain, deliver and maintain highest standards of quality
+                in all our operations through systematic and professional approach backed by managerial commitment and
+                teamwork so as to achieve maximum possible customer satisfaction with unerring regularity on a lasting basis.
+            </p>
+            <p>
+                We endeavor to provide an efficient team, encourage its creativity and train them to keep pace with the
+                latest technological advances for continuous growth of self and organization, its performance and
+                excellence in quality.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 Senthil Engineering Works, Madurai. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('#navMenu a').forEach(a =>
+        a.addEventListener('click', () => document.getElementById('navMenu').classList.remove('active'))
+    );
+</script>
+</body>
+</html>

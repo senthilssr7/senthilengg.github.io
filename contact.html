@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Senthil Engineering Works</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-badge">SEW</div>
+            <div class="logo-text">Senthil Engineering Works<small>Construction &amp; Structural Engineering</small></div>
+        </a>
+        <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="document.getElementById('navMenu').classList.toggle('active')">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header">
+    <div class="ph-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact Us</div>
+        <h1>Contact Us</h1>
+        <p>Reach out for enquiries, quotations, or project discussions.</p>
+    </div>
+</div>
+
+<section class="content-section alt">
+    <div class="section-inner">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Our Office</h2>
+        <p class="section-subtitle">We're based in Madurai, Tamil Nadu and serve clients across India.</p>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Senthil Engineering Works</h3>
+                <div class="c-item">
+                    <div class="c-icon">📍</div>
+                    <div>
+                        <div class="c-label">Address</div>
+                        <div class="c-val">
+                            Plot No. 4, 4th Street,<br>
+                            Sowbaghya Nagar, Thirunagar,<br>
+                            Madurai &ndash; 625 006,<br>
+                            Tamil Nadu, India.
+                        </div>
+                    </div>
+                </div>
+                <div class="c-item">
+                    <div class="c-icon">📞</div>
+                    <div>
+                        <div class="c-label">Phone</div>
+                        <div class="c-val">
+                            <a href="tel:04522484548">0452 &ndash; 2484548</a><br>
+                            <a href="tel:+919443324887">+91 94433 24887</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="c-item">
+                    <div class="c-icon">👤</div>
+                    <div>
+                        <div class="c-label">Managing Director</div>
+                        <div class="c-val">V. Swaminathan</div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.0!2d78.09!3d9.92!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwNTUnMTIuMCJOIDc4wrAwNScyNC4wIkU!5e0!3m2!1sen!2sin!4v1"
+                    allowfullscreen="" loading="lazy"
+                    title="Senthil Engineering Works, Madurai"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="section-inner">
+        <div class="section-label">Send a Message</div>
+        <h2 class="section-title">Enquiry Form</h2>
+        <p class="section-subtitle">Fill out the form below and we'll get back to you shortly.</p>
+        <div class="form-wrapper">
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form" id="contactForm">
+                <input type="hidden" name="_subject" value="New enquiry from SEW Website">
+                <input type="text" name="_gotcha" style="display:none">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name <span>*</span></label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address <span>*</span></label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject <span>*</span></label>
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected>Select a topic</option>
+                            <option value="Project Enquiry">Project Enquiry</option>
+                            <option value="Quotation Request">Quotation Request</option>
+                            <option value="Partnership">Partnership</option>
+                            <option value="General Enquiry">General Enquiry</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message <span>*</span></label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Describe your requirement..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-accent">Send Message</button>
+            </form>
+            <div id="formSuccess" class="form-success" style="display:none;">
+                ✅ Thank you! Your message has been sent successfully. We'll get back to you soon.
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 Senthil Engineering Works, Madurai. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('#navMenu a').forEach(a =>
+        a.addEventListener('click', () => document.getElementById('navMenu').classList.remove('active'))
+    );
+</script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senthil Engineering Works | Construction &amp; Structural Engineering</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-badge">SEW</div>
+            <div class="logo-text">Senthil Engineering Works<small>Construction &amp; Structural Engineering</small></div>
+        </a>
+        <ul id="navMenu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="document.getElementById('navMenu').classList.toggle('active')">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-badge">Structural &amp; Mechanical Engineering Specialists</div>
+        <h1>Senthil <span>Engineering</span> Works</h1>
+        <p class="tagline">Construction of Refineries, Petrochemicals, Power Plants, Dairy Farms, Sugar Plants &amp; Textile Industries</p>
+        <p class="sub">Madurai, Tamil Nadu &bull; 40+ Years of Excellence</p>
+        <div class="hero-buttons">
+            <a href="contact.html" class="btn btn-accent">Contact Us</a>
+            <a href="projects.html" class="btn btn-outline">View Projects</a>
+        </div>
+    </div>
+</section>
+
+<!-- Stats -->
+<div class="stats-bar">
+    <div class="stats-grid">
+        <div>
+            <div class="stat-number">40+</div>
+            <div class="stat-label">Years of Experience</div>
+        </div>
+        <div>
+            <div class="stat-number">35+</div>
+            <div class="stat-label">Major Projects Completed</div>
+        </div>
+        <div>
+            <div class="stat-number">1.5 Cr</div>
+            <div class="stat-label">Annual Turnover</div>
+        </div>
+        <div>
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Welding Machines</div>
+        </div>
+    </div>
+</div>
+
+<!-- Features / Quick Links -->
+<section class="content-section alt">
+    <div class="section-inner">
+        <div class="section-label">Explore</div>
+        <h2 class="section-title">What We Offer</h2>
+        <p class="section-subtitle">A comprehensive range of structural and mechanical engineering services.</p>
+        <div class="home-features">
+            <div class="home-feature">
+                <div class="hf-icon">🏗️</div>
+                <h3>About Us</h3>
+                <p>40+ years of experience in piping, structural and mechanical field works with a skilled professional team.</p>
+                <a href="about.html">Learn More &rarr;</a>
+            </div>
+            <div class="home-feature">
+                <div class="hf-icon">🏅</div>
+                <h3>Quality Policy</h3>
+                <p>Committed to the highest standards of quality through systematic approach and managerial commitment.</p>
+                <a href="about.html#quality">Learn More &rarr;</a>
+            </div>
+            <div class="home-feature">
+                <div class="hf-icon">🏭</div>
+                <h3>Major Projects</h3>
+                <p>35+ projects across BHEL, NPCIL, TNPL, CPCL, Saint Gobain, and leading industrial clients.</p>
+                <a href="projects.html">Learn More &rarr;</a>
+            </div>
+            <div class="home-feature">
+                <div class="hf-icon">📞</div>
+                <h3>Contact Us</h3>
+                <p>Get in touch for enquiries, quotations, or project discussions at our Madurai office.</p>
+                <a href="contact.html">Get In Touch &rarr;</a>
+            </div>
+            <div class="home-feature">
+                <div class="hf-icon">🔧</div>
+                <h3>Our Services</h3>
+                <p>Structural fabrication &amp; erection, grit blasting, painting, piping, and RC pre-casting.</p>
+                <a href="about.html">Learn More &rarr;</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 Senthil Engineering Works, Madurai. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('#navMenu a').forEach(a =>
+        a.addEventListener('click', () => document.getElementById('navMenu').classList.remove('active'))
+    );
+</script>
+</body>
+</html>

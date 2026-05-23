@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Senthil Engineering Works</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-badge">SEW</div>
+            <div class="logo-text">Senthil Engineering Works<small>Construction &amp; Structural Engineering</small></div>
+        </a>
+        <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="document.getElementById('navMenu').classList.toggle('active')">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="ph-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Gallery</div>
+        <h1>Our Gallery</h1>
+        <p>A showcase of our engineering projects and on-site work.</p>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="content-section" style="background: linear-gradient(135deg, #0c1a2a 0%, #1a3a5c 60%, #0f2940 100%);">
+    <div class="section-inner">
+        <div class="gallery-container">
+            <!-- Main Image Display -->
+            <div class="gallery-main">
+                <button class="gallery-nav gallery-prev" onclick="changeImage(-1)">&#10094;</button>
+                <img id="mainImage" src="images/gemini-watermark-removed.png" alt="Gallery Image" onclick="openLightbox()">
+                <button class="gallery-nav gallery-next" onclick="changeImage(1)">&#10095;</button>
+            </div>
+
+            <!-- Thumbnails -->
+            <div class="gallery-thumbnails" id="thumbnails">
+                <img src="images/gemini-watermark-removed.png" alt="Image 1" class="thumb active" onclick="selectImage(0)">
+                <img src="images/gemini-watermark-removed (1).png" alt="Image 2" class="thumb" onclick="selectImage(1)">
+                <img src="images/gemini-watermark-removed (2).png" alt="Image 3" class="thumb" onclick="selectImage(2)">
+                <img src="images/gemini-watermark-removed (3).png" alt="Image 4" class="thumb" onclick="selectImage(3)">
+                <img src="images/gemini-watermark-removed (4).png" alt="Image 5" class="thumb" onclick="selectImage(4)">
+                <img src="images/gemini-watermark-removed (5).png" alt="Image 6" class="thumb" onclick="selectImage(5)">
+                <img src="images/gemini-watermark-removed (6).png" alt="Image 7" class="thumb" onclick="selectImage(6)">
+                <img src="images/gemini-watermark-removed (7).png" alt="Image 8" class="thumb" onclick="selectImage(7)">
+                <img src="images/gemini-watermark-removed (8).png" alt="Image 9" class="thumb" onclick="selectImage(8)">
+                <img src="images/gemini-watermark-removed (9).png" alt="Image 10" class="thumb" onclick="selectImage(9)">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <div class="lightbox-overlay" onclick="closeLightbox()"></div>
+    <div class="lightbox-content">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <button class="lightbox-nav lightbox-prev" onclick="changeImage(-1)">&#10094;</button>
+        <img id="lightboxImage" src="" alt="Enlarged Image">
+        <button class="lightbox-nav lightbox-next" onclick="changeImage(1)">&#10095;</button>
+    </div>
+    <div class="lightbox-thumbnails" id="lightboxThumbnails">
+        <img src="images/gemini-watermark-removed.png" alt="Image 1" class="lb-thumb active" onclick="selectImage(0)">
+        <img src="images/gemini-watermark-removed (1).png" alt="Image 2" class="lb-thumb" onclick="selectImage(1)">
+        <img src="images/gemini-watermark-removed (2).png" alt="Image 3" class="lb-thumb" onclick="selectImage(2)">
+        <img src="images/gemini-watermark-removed (3).png" alt="Image 4" class="lb-thumb" onclick="selectImage(3)">
+        <img src="images/gemini-watermark-removed (4).png" alt="Image 5" class="lb-thumb" onclick="selectImage(4)">
+        <img src="images/gemini-watermark-removed (5).png" alt="Image 6" class="lb-thumb" onclick="selectImage(5)">
+        <img src="images/gemini-watermark-removed (6).png" alt="Image 7" class="lb-thumb" onclick="selectImage(6)">
+        <img src="images/gemini-watermark-removed (7).png" alt="Image 8" class="lb-thumb" onclick="selectImage(7)">
+        <img src="images/gemini-watermark-removed (8).png" alt="Image 9" class="lb-thumb" onclick="selectImage(8)">
+        <img src="images/gemini-watermark-removed (9).png" alt="Image 10" class="lb-thumb" onclick="selectImage(9)">
+    </div>
+</div>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 Senthil Engineering Works, Madurai. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    const images = [
+        'images/gemini-watermark-removed.png',
+        'images/gemini-watermark-removed (1).png',
+        'images/gemini-watermark-removed (2).png',
+        'images/gemini-watermark-removed (3).png',
+        'images/gemini-watermark-removed (4).png',
+        'images/gemini-watermark-removed (5).png',
+        'images/gemini-watermark-removed (6).png',
+        'images/gemini-watermark-removed (7).png',
+        'images/gemini-watermark-removed (8).png',
+        'images/gemini-watermark-removed (9).png'
+    ];
+
+    let currentIndex = 0;
+    let lightboxOpen = false;
+
+    function selectImage(index) {
+        currentIndex = index;
+        updateDisplay();
+    }
+
+    function changeImage(direction) {
+        currentIndex = (currentIndex + direction + images.length) % images.length;
+        updateDisplay();
+    }
+
+    function updateDisplay() {
+        document.getElementById('mainImage').src = images[currentIndex];
+
+        // Update gallery thumbnails
+        document.querySelectorAll('.thumb').forEach((t, i) => {
+            t.classList.toggle('active', i === currentIndex);
+        });
+
+        // Update lightbox if open
+        if (lightboxOpen) {
+            document.getElementById('lightboxImage').src = images[currentIndex];
+            document.querySelectorAll('.lb-thumb').forEach((t, i) => {
+                t.classList.toggle('active', i === currentIndex);
+            });
+        }
+    }
+
+    function openLightbox() {
+        lightboxOpen = true;
+        document.getElementById('lightboxImage').src = images[currentIndex];
+        document.getElementById('lightbox').classList.add('active');
+        document.body.style.overflow = 'hidden';
+        document.querySelectorAll('.lb-thumb').forEach((t, i) => {
+            t.classList.toggle('active', i === currentIndex);
+        });
+    }
+
+    function closeLightbox() {
+        lightboxOpen = false;
+        document.getElementById('lightbox').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') changeImage(-1);
+        if (e.key === 'ArrowRight') changeImage(1);
+        if (e.key === 'Escape' && lightboxOpen) closeLightbox();
+    });
+
+    // Nav menu close on link click
+    document.querySelectorAll('#navMenu a').forEach(a =>
+        a.addEventListener('click', () => document.getElementById('navMenu').classList.remove('active'))
+    );
+</script>
+</body>
+</html>
